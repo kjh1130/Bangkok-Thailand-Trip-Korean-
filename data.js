@@ -43,6 +43,7 @@ const CATS = {
   sight:    { color: '#6f4bff', label: '관광지', icon: '🏛️' },
   shopping: { color: '#e04fd0', label: '쇼핑', icon: '🛍️' },
   airport:  { color: '#1a73e8', label: '공항', icon: '✈️' },
+  hotel:    { color: '#2c3e50', label: '숙소', icon: '🏨' },
 };
 
 // 시간대 필터: [시작, 끝) 시각. 새벽은 자정 넘긴 시간(24~27)으로도 비교
@@ -167,4 +168,5 @@ const PINS = [
   {"id": "letsrelax_onsen", "cat": "massage", "open": [10, 24], "name": "렛츠 릴랙스 온센 & 스파 (통로)", "note": "중가 · 커플룸\n일본식 온천탕 + 타이·아로마 마사지, 끝나면 망고 찹쌀밥. 온천탕은 남녀 분리\n웨이팅: 예약 권장", "lngLat": [100.582337, 13.7317629], "gmap": "https://www.google.com/maps/search/?api=1&query=Let%27s%20Relax%20Onsen%20and%20Spa%20Thonglor", "hours": "매일 10:00~24:00"},
   {"id": "divana_virtue", "cat": "massage", "open": [10, 23], "name": "디바나 버츄 스파", "note": "고급 · 커플 스위트\n정원 딸린 단독 주택 스파. 아로마 마사지, 밀크 배스, 커플 패키지. 끝나면 다과\n웨이팅: 예약 필수", "lngLat": [100.5214018, 13.7211354], "gmap": "https://www.google.com/maps/search/?api=1&query=Divana%20Virtue%20Spa", "hours": "화~금 11:00~23:00, 토~월 10:00~23:00"},
   {"id": "oasis_spa", "cat": "massage", "open": [10, 24], "name": "오아시스 스파 (수쿰빗 31)", "note": "고급 · 커플 스위트\n단독 주택 스파. 타이·아로마 마사지, 커플 패키지. BTS역에서 픽업 차량\n웨이팅: 예약 필수", "lngLat": [100.5682302, 13.7408327], "gmap": "https://www.google.com/maps/search/?api=1&query=Oasis%20Spa%20Bangkok%20Sukhumvit%2031", "hours": "매일 10:00~24:00"},
+  {"id": "bless_hotel", "cat": "hotel", "open": [0, 24], "name": "더 블레스 호텔 & 레지던스 (숙소)", "th": "เดอะ เบลส โฮเท็ล แอนด์ เรสซิเดนซ์", "note": "우리 숙소 · 수쿰윗 소이 33\n체크인 14:00 / 체크아웃 12:00. 프롬퐁역 도보 7~10분, 엠스피어 길 건너. 수영장은 본관 8층", "lngLat": [100.5680091, 13.7336654], "gmap": "https://www.google.com/maps/search/?api=1&query=The%20Bless%20Hotel%20%26%20Residence%20Bangkok", "hours": "24시간"},
 ];
